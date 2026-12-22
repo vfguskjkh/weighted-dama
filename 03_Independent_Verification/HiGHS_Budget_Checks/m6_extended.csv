@@ -1,0 +1,2 @@
+cfg,archived_upper,budget,rows,columns,binary_columns,solver,threads,seed,limit_s,status,run_s,input_gzip_sha256
+M6,6,5,61566,44807,19357,HiGHS 1.16.1,1,17,120,Infeasible,37.943766,dc97a3d475036f98e4e8267491c4f8f2754c80b6df4c67374621434dcc3ea78e
