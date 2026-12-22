@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the archived software version you use."
+title: "Weighted DAMA: Reproduction materials for cost-optimal synthesis of distributed covert sensor attacks with selective communication in discrete-event systems"
+type: software
+authors:
+  - family-names: Song
+    given-names: Yirui
+version: "1.0.0"
+keywords:
+  - discrete-event systems
+  - distributed synthesis
+  - mixed-integer linear programming
+  - reproducibility

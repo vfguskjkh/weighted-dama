@@ -1,0 +1,32 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i7-1260P",
+  "physical_cores": 12,
+  "logical_processors": 16,
+  "installed_RAM_bytes": 17179869184,
+  "usable_RAM_bytes": 16870006784,
+  "OS": "Windows 11 Home China 10.0.26200 x64",
+  "python": "CPython 3.10.7 (MSC v.1933 64 bit)",
+  "pythonhashseed": 17,
+  "threads_per_solver": 1,
+  "model": "Algorithm 1, Section IV-C (5), equality restrictions on z_com in M5/M6",
+  "exact_backend": "custom exact MILP decomposition, MiniSat 2.2 through python-sat 1.9.dev27, continuous difference LP via integral longest paths",
+  "exclusion": "Glucose 4.2 via python-sat 1.9.dev27, DRUP checked by rup.py",
+  "exact_tolerance": 0,
+  "randomization": "No randomized heuristic enabled by the scripts. PySAT uses bundled solver defaults without an explicit SAT seed. Menus, successors and frontier sorted or fixed.",
+  "raw_highs": {
+    "version": "1.16.1",
+    "threads": 1,
+    "random_seed": 17,
+    "mip_rel_gap": 0,
+    "mip_abs_gap": 0,
+    "mip_feasibility_tolerance": 0.000001,
+    "primal_feasibility_tolerance": 1e-7,
+    "dual_feasibility_tolerance": 1e-7,
+    "objective_replay_abs_tolerance": 0.0001,
+    "per_subproblem_limit_seconds": 30
+  },
+  "memory": "psutil 7.2.2, Windows peak_wset in bytes, per process, last sample at result construction",
+  "time": "perf_counter seconds, from solve entry through writing the partial, upper and lower certificates. Process startup, imports, final result/hash write, independent postchecks and full enumeration excluded.",
+  "overlap": "Serial exact cold starts. M1 trials 1 and 2 overlapped part of the separate raw M1 run. M6 trial 2 overlapped raw M3. Background load was uncontrolled.",
+  "benchmark": "Fresh process for each trial, T_full excludes reference and setup."
+}

@@ -1,0 +1,20 @@
+% Requires booktabs.
+\begin{table}[t]
+\caption{Incremental synthesis for the model in Fig.~3}
+\label{tab:figthree-compact}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Configuration & $B^*$ & $|S|$ & $|W|$ & Iter. & Time (s)\\
+\midrule
+Selective ($\lambda=2$) & 4 & 2739 & 6524 & 105 & 4.889\\
+High fee ($\lambda=13$) & 14 & 879 & 2384 & 43 & 0.463\\
+No communication & 14 & 451 & 838 & 20 & 0.129\\
+No snapshot & 6 & 3156 & 7493 & 120 & 7.359\\
+Fixed rounds & 6 & 5721 & 12309 & 137 & 14.529\\
+Static symbols & 6 & 5395 & 12725 & 152 & 21.189\\
+\bottomrule
+\end{tabular*}\par
+\smallskip\begin{minipage}{\linewidth}\footnotesize Algorithm~1 starts with $S=\emptyset$ and $U=\infty$. Times are medians of three cold runs with exact MILP decomposition, including replay and lower-bound checks. The session fee is two unless indicated.\end{minipage}
+\end{table}

@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-22T05:28:20.771654+00:00",
+  "hashes": {
+    "iterations.csv": "c713929f52190a486b2776383df5b0abbac155f519bacf1d40ab0a0723b614a2",
+    "result.json": "8f374d4643896437ec10aa0860c2ff1d6d3a4dedc86d3005632462ab97b478e9",
+    "trace.jsonl": "d65603723d110653a0dc000e4c2922b4ce730257eae853a724420a3b7d6ac2c4",
+    "lower.cnf": "676b682b6df26aa0bc1b827b7d0201b943cdfb829cccae8cfff60b02003b9012",
+    "lower.drup": "f4d9dde7b3fd7ff37d4a47e5c82b5c2d1d4034bc7f65e34d7153a34551638d86",
+    "lower.json": "7072c1e4008f1738a8ff70666fc7a61121013e7d25bb2fcafe16bb2274fd85b5",
+    "partial.json": "11d3686617c9824c9da800b7dbf745df12e2cff5f74944e06c2ea786e4551645",
+    "upper.json": "a2f2dc11dfd95ce551bb47ceaad3849f745b927d049995c922d289f0b81b0f83"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "result": "UNSAT",
+  "excluded_budget": 3,
+  "variables": 2902,
+  "clauses": 10282,
+  "paths": {
+    "cycle": 705,
+    "failure": 1480,
+    "over": 1864,
+    "leaves": 811
+  },
+  "stats": {
+    "restarts": 1,
+    "conflicts": 23,
+    "decisions": 5651,
+    "propagations": 8322
+  },
+  "cnf_sha256": "676b682b6df26aa0bc1b827b7d0201b943cdfb829cccae8cfff60b02003b9012",
+  "proof_sha256": "f4d9dde7b3fd7ff37d4a47e5c82b5c2d1d4034bc7f65e34d7153a34551638d86",
+  "proof_lines": 27
+}

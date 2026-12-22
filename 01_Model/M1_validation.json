@@ -1,0 +1,23 @@
+{
+  "G": [
+    102,
+    279
+  ],
+  "R": [
+    50,
+    137
+  ],
+  "Z": [
+    790,
+    2045
+  ],
+  "T_reference": 0.0017257000145036727,
+  "nominal_observer_pairs": 50,
+  "nominal_physical_pairs": 100,
+  "A1": true,
+  "A2": true,
+  "A3": true,
+  "language_equal": true,
+  "nominal_deadlock_free": true,
+  "avoids_Xd": true
+}

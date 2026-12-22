@@ -1,0 +1,64 @@
+event,class,owner,controllable,observed_by,report,edit_cost
+a0,owned,1,1,1,a0,0
+a0,owned,1,1,1,-,0
+a1,owned,1,1,1,a1,0
+a1,owned,1,1,1,-,0
+b0,owned,2,1,2,b0,0
+b0,owned,2,1,2,-,0
+b1,owned,2,1,2,b1,0
+b1,owned,2,1,2,-,0
+c0,owned,2,1,2,c0,0
+c0,owned,2,1,2,-,0
+c1,owned,2,1,2,c1,0
+c1,owned,2,1,2,-,0
+d0,owned,3,1,3,d0,0
+d0,owned,3,1,3,-,0
+d1,owned,3,1,3,d1,0
+d1,owned,3,1,3,-,0
+g0,protected,,1,1 2 3,,
+g1,protected,,1,1 2 3,,
+h,protected,,1,1 2 3,,
+h0,protected,,1,1 2 3,,
+h1,protected,,1,1 2 3,,
+r*,owned,3,1,3,r*,0
+r*,owned,3,1,3,-,0
+r*,owned,3,1,3,t,1
+r00,owned,3,1,3,r00,0
+r00,owned,3,1,3,-,0
+r00,owned,3,1,3,t,1
+r01,owned,3,1,3,r01,0
+r01,owned,3,1,3,-,0
+r01,owned,3,1,3,t,1
+r10,owned,3,1,3,r10,0
+r10,owned,3,1,3,-,0
+r10,owned,3,1,3,t,1
+r11,owned,3,1,3,r11,0
+r11,owned,3,1,3,-,0
+r11,owned,3,1,3,t,1
+ro,owned,3,1,3,ro,0
+ro,owned,3,1,3,-,0
+ro,owned,3,1,3,t,1
+s*,owned,1,1,1,s*,0
+s*,owned,1,1,1,-,0
+s*,owned,1,1,1,u,1
+s0,owned,1,1,1,s0,0
+s0,owned,1,1,1,-,0
+s0,owned,1,1,1,u,1
+s1,owned,1,1,1,s1,0
+s1,owned,1,1,1,-,0
+s1,owned,1,1,1,u,1
+t,owned,3,1,3,t,0
+t,owned,3,1,3,-,0
+t,owned,3,1,3,r00,1
+t,owned,3,1,3,r01,1
+t,owned,3,1,3,r10,1
+t,owned,3,1,3,r11,1
+t,owned,3,1,3,ro,1
+t,owned,3,1,3,r*,8
+tau0,hidden,,0,,,
+tau1,hidden,,0,,,
+u,owned,1,1,1,u,0
+u,owned,1,1,1,-,0
+u,owned,1,1,1,s0,1
+u,owned,1,1,1,s1,1
+u,owned,1,1,1,s*,6

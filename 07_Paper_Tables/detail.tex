@@ -1,0 +1,20 @@
+% Requires booktabs.
+\begin{table*}[t]
+\caption{Partial and full DAMA sizes and independently certified budgets}
+\label{tab:figthree-detail}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.09}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrrrr@{}}
+\toprule
+Case & $B^*$ & Excl. & $|S|$ & $|W|$ & $|E_S|$ & $|W_{\rm opt}|$ & $|R_\pi|$ & $|V|$ & $|E|$ & Exp.\,(\%) & Gen.\,(\%) & MiB\\
+\midrule
+M1 & 4 & 3 & 2739 & 6524 & 8006 & 2036 & 386 & 64106 & 94838 & 4.27 & 10.18 & 46.9\\
+M2 & 14 & 13 & 879 & 2384 & 2886 & 912 & 322 & 64106 & 94838 & 1.37 & 3.72 & 38.3\\
+M3 & 14 & 13 & 451 & 838 & 1156 & 108 & 322 & 1422 & 2236 & 31.72 & 58.93 & 28.0\\
+M4 & 6 & 5 & 3156 & 7493 & 10225 & 2145 & 293 & 17246 & 31590 & 18.30 & 43.45 & 48.2\\
+M5 & 6 & 5 & 5721 & 12309 & 15572 & 3192 & 641 & 64106 & 94838 & 8.92 & 19.20 & 59.1\\
+M6 & 6 & 5 & 5395 & 12725 & 15854 & 3847 & 449 & 64106 & 94838 & 8.42 & 19.85 & 61.3\\
+\bottomrule
+\end{tabular*}\par
+\smallskip\begin{minipage}{\linewidth}\footnotesize M1--M6 denote selective requests, high fee, no communication, no payload, fixed rounds and static symbols. Excl.\ is the infeasible budget $B^*-1$. Expansion and generation use $|V|$ as denominator. Memory is the median peak working set. Full graphs were counted only after the synthesis runs were frozen.\end{minipage}
+\end{table*}

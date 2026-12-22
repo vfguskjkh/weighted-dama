@@ -1,0 +1,24 @@
+{
+  "cfg": "M1",
+  "communication_fee": 2,
+  "rank": 14,
+  "cost": 4,
+  "reachable_nodes": 489,
+  "reachable_edges": 552,
+  "environment_edges": 294,
+  "expanded_nodes": 429,
+  "partial_nodes": 1161,
+  "partial_edges": 1384,
+  "local_keys": 147,
+  "request_keys": 14,
+  "terminal_nodes": 60,
+  "terminal_estimates": [
+    {
+      "states": [
+        "D0",
+        "D1"
+      ],
+      "count": 60
+    }
+  ]
+}

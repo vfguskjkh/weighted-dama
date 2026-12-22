@@ -1,0 +1,56 @@
+[
+  {
+    "cfg": "M1",
+    "columns": 22474,
+    "rows": 30652,
+    "original_nonbudget_rows_satisfied": 30651,
+    "C0": 4,
+    "excluded_budget": 3,
+    "only_budget_violated_by": 1
+  },
+  {
+    "cfg": "M2",
+    "columns": 7830,
+    "rows": 11246,
+    "original_nonbudget_rows_satisfied": 11245,
+    "C0": 14,
+    "excluded_budget": 13,
+    "only_budget_violated_by": 1
+  },
+  {
+    "cfg": "M3",
+    "columns": 2599,
+    "rows": 3993,
+    "original_nonbudget_rows_satisfied": 3992,
+    "C0": 14,
+    "excluded_budget": 13,
+    "only_budget_violated_by": 1
+  },
+  {
+    "cfg": "M4",
+    "columns": 23991,
+    "rows": 37541,
+    "original_nonbudget_rows_satisfied": 37540,
+    "C0": 6,
+    "excluded_budget": 5,
+    "only_budget_violated_by": 1
+  },
+  {
+    "cfg": "M5",
+    "columns": 43757,
+    "rows": 59654,
+    "original_nonbudget_rows_satisfied": 59653,
+    "C0": 6,
+    "excluded_budget": 5,
+    "only_budget_violated_by": 1
+  },
+  {
+    "cfg": "M6",
+    "columns": 44807,
+    "rows": 61566,
+    "original_nonbudget_rows_satisfied": 61565,
+    "C0": 6,
+    "excluded_budget": 5,
+    "only_budget_violated_by": 1
+  }
+]
