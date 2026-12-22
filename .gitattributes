@@ -1,0 +1,4 @@
+# Keep the frozen bytes identical across checkouts, including Windows.
+* -text
+*.gz binary
+*.zip binary
